@@ -12,13 +12,13 @@ This repository serves as our central hub for algorithm implementations, data st
 
 | Section | Description |
 |---|---|
-| [Algorithms](./algorithms/) | Algorithm implementations |
-| [Notes](./notes/) | Learning notes and explanations |
-| [Problems](./problems/) | Solved programming problems |
-| [Contests](./contests/) | Contest practice and upsolving |
-| [Team](./team/) | Team information and progress |
-| [Templates](./templates/) | Reusable code and documentation |
-| [Docs](./docs/) | Repository documentation |
+| [Algorithms](./algorithms/README.md) | Algorithm implementations |
+| [Notes](./notes/README.md) | Learning notes and explanations |
+| [Problems](./problems/README.md) | Solved programming problems |
+| [Contests](./contests/README.md) | Contest practice and upsolving |
+| [Team](./team/README.md) | Team information and progress |
+| [Templates](./templates/README.md) | Reusable code and documentation |
+| [Docs](./docs/README.md) | Repository documentation |
 
 ---
 
@@ -28,19 +28,19 @@ Reusable implementations of fundamental and advanced algorithms.
 
 | Topic | Resources |
 |---|---|
-| Data Structures | [Data Structures](./algorithms/data-structures/) |
-| Graph Theory | [Graph](./algorithms/graph/) |
-| Sorting & Searching | [Sorting & Searching](./algorithms/sorting-searching/) |
-| Mathematics | [Math](./algorithms/math/) |
-| Strings | [Strings](./algorithms/strings/) |
-| Geometry | [Geometry](./algorithms/geometry/) |
+| Data Structures | [Data Structures](./algorithms/data-structures/README.md) |
+| Graph Theory | [Graph](./algorithms/graph/README.md) |
+| Sorting & Searching | [Sorting & Searching](./algorithms/sorting-searching/README.md) |
+| Mathematics | [Math](./algorithms/math/README.md) |
+| Strings | [Strings](./algorithms/strings/README.md) |
+| Geometry | [Geometry](./algorithms/geometry/README.md) |
 
 ### Existing Implementations
 
-- [DSA YouTube Examples](./algorithms/data-structures/DSA-Youtube/)
-- [Linked List](./algorithms/data-structures/linked-list/)
-- [My ICPC Implementations](./algorithms/graph/myICPC/)
-- [Quick Sort](./algorithms/sorting-searching/quick-sort/)
+- [DSA YouTube Examples](./algorithms/data-structures/DSA-Youtube/README.md)
+- [Linked List](./algorithms/data-structures/linked-list/README.md)
+- [My ICPC Implementations](./algorithms/graph/myICPC/README.md)
+- [Quick Sort](./algorithms/sorting-searching/quick-sort/README.md)
 
 ---
 
@@ -50,19 +50,19 @@ Organized educational materials and theoretical explanations.
 
 | Topic | Resources |
 |---|---|
-| 01. Complexity Analysis | [Open](./notes/01-complexity-analysis/) |
-| 02. Data Structures | [Open](./notes/02-data-structures/) |
-| 03. Sorting & Searching | [Open](./notes/03-sorting-searching/) |
-| 04. Graph Theory | [Open](./notes/04-graph-theory/) |
-| 05. Dynamic Programming | [Open](./notes/05-dynamic-programming/) |
-| 06. Greedy Algorithms | [Open](./notes/06-greedy/) |
-| 07. Number Theory | [Open](./notes/07-number-theory/) |
-| 08. String Algorithms | [Open](./notes/08-string-algorithms/) |
-| 09. Computational Geometry | [Open](./notes/09-geometry/) |
+| 01. Complexity Analysis | [Open](./notes/01-complexity-analysis/README.md) |
+| 02. Data Structures | [Open](./notes/02-data-structures/README.md) |
+| 03. Sorting & Searching | [Open](./notes/03-sorting-searching/README.md) |
+| 04. Graph Theory | [Open](./notes/04-graph-theory/README.md) |
+| 05. Dynamic Programming | [Open](./notes/05-dynamic-programming/README.md) |
+| 06. Greedy Algorithms | [Open](./notes/06-greedy/README.md) |
+| 07. Number Theory | [Open](./notes/07-number-theory/README.md) |
+| 08. String Algorithms | [Open](./notes/08-string-algorithms/README.md) |
+| 09. Computational Geometry | [Open](./notes/09-geometry/README.md) |
 
 ### Additional Resources
 
-- [Data Structures Sheets](./notes/02-data-structures/resources/DSA-Sheets/)
+- [Data Structures Sheets](./notes/02-data-structures/resources/DSA-Sheets/README.md)
 
 ---
 
@@ -72,17 +72,17 @@ Solutions to programming problems from different competitive programming platfor
 
 | Platform | Directory |
 |---|---|
-| Codeforces | [Problems](./problems/codeforces/) |
-| AtCoder | [Problems](./problems/atcoder/) |
-| CSES | [Problems](./problems/cses/) |
-| HackerRank | [Problems](./problems/hackerrank/) |
-| Kattis | [Problems](./problems/kattis/) |
-| Other | [Problems](./problems/other/) |
+| Codeforces | [Problems](./problems/codeforces/README.md) |
+| AtCoder | [Problems](./problems/atcoder/README.md) |
+| CSES | [Problems](./problems/cses/README.md) |
+| HackerRank | [Problems](./problems/hackerrank/README.md) |
+| Kattis | [Problems](./problems/kattis/README.md) |
+| Other | [Problems](./problems/other/README.md) |
 
 ### Existing Solutions
 
-- [HackerRank Solutions](./problems/hackerrank/)
-- [Other Practice Problems](./problems/other/Haker2/)
+- [HackerRank Solutions](./problems/hackerrank/README.md)
+- [Other Practice Problems](./problems/other/Haker2/README.md)
 
 ---
 
@@ -92,15 +92,15 @@ Contest practice, team competitions, and post-contest analysis.
 
 | Category | Resources |
 |---|---|
-| Team Contests | [Open](./contests/team-contests/) |
-| Virtual Contests | [Open](./contests/virtual-contests/) |
-| Upsolving | [Open](./contests/upsolving/) |
+| Team Contests | [Open](./contests/team-contests/README.md) |
+| Virtual Contests | [Open](./contests/virtual-contests/README.md) |
+| Upsolving | [Open](./contests/upsolving/README.md) |
 
 ### Contest Archives
 
-- [Cheetah 2025](./contests/team-contests/Cheetah2025/)
-- [ICPC Star](./contests/virtual-contests/ICPC-Star/)
-- [Star Examples](./contests/virtual-contests/Star-Example/)
+- [Cheetah 2025](./contests/team-contests/Cheetah2025/README.md)
+- [ICPC Star](./contests/virtual-contests/ICPC-Star/README.md)
+- [Star Examples](./contests/virtual-contests/Star-Example/README.md)
 - [Pending Problems](./contests/upsolving/pending-problems.md)
 
 ---
@@ -122,16 +122,16 @@ Reusable templates for consistent documentation and competitive programming.
 - [Algorithm Template](./templates/algorithm-template.md)
 - [Problem Template](./templates/problem-template.md)
 - [Contest Template](./templates/contest-template.md)
-- [C++ Templates](./templates/cpp/)
-- [ICPC Templates](./templates/cpp/ICPC/)
+- [C++ Templates](./templates/cpp/README.md)
+- [ICPC Templates](./templates/cpp/ICPC/README.md)
 
 ---
 
 ## 7. Documentation
 
-- [Documentation](./docs/)
+- [Documentation](./docs/README.md)
 - [Migration History](./docs/migration.md)
-- [Legacy Resources](./docs/legacy-resources/)
+- [Legacy Resources](./docs/legacy-resources/README.md)
 
 ---
 
