@@ -98,7 +98,6 @@ Contest practice, team competitions, and post-contest analysis.
 
 ### Contest Archives
 
-- [Cheetah 2025](./contests/team-contests/Cheetah2025/README.md)
 - [ICPC Star](./contests/virtual-contests/ICPC-Star/README.md)
 - [Star Examples](./contests/virtual-contests/Star-Example/README.md)
 - [Pending Problems](./contests/upsolving/pending-problems.md)
@@ -130,8 +129,6 @@ Reusable templates for consistent documentation and competitive programming.
 ## 7. Documentation
 
 - [Documentation](./docs/README.md)
-- [Migration History](./docs/migration.md)
-- [Legacy Resources](./docs/legacy-resources/README.md)
 
 ---
 
@@ -180,3 +177,22 @@ Build a strong foundation in competitive programming, improve individual problem
 **One problem at a time. One algorithm at a time.**
 
 *Built together, prepared for ICPC.*
+
+<!-- DIRECTORY-CONTENTS:START -->
+## Directory Contents
+
+### Subdirectories
+
+- [algorithms](algorithms/README.md)
+- [contests](contests/README.md)
+- [docs](docs/README.md)
+- [notes](notes/README.md)
+- [problems](problems/README.md)
+- [team](team/README.md)
+- [templates](templates/README.md)
+
+### Files
+
+- [CONTRIBUTING.md](CONTRIBUTING.md)
+- [LICENSE](LICENSE)
+<!-- DIRECTORY-CONTENTS:END -->
