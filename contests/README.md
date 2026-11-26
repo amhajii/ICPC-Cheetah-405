@@ -5,7 +5,6 @@
 
 ### Subdirectories
 
-- [team-contests](team-contests/README.md)
-- [upsolving](upsolving/README.md)
+- [codeforces](codeforces)
 - [virtual-contests](virtual-contests/README.md)
 <!-- DIRECTORY-CONTENTS:END -->
