@@ -1,1 +1,30 @@
 /private-tests/*
+.exe
+
+# C++ build artifacts
+*.o
+*.obj
+*.a
+*.lib
+*.so
+*.dylib
+*.dll
+*.out
+*.exe
+
+# Build directories and generated CMake files
+/build/
+/cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+Makefile
+
+# IDE and editor files
+.vscode/
+.idea/
+*.user
+*.suo
+*.swp
+*~
