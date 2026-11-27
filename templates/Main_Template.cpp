@@ -30,10 +30,18 @@ Details:
 #define vecInt vector<int>
 #define ALL(x) x.begin(), x.end()
 #define SORT(x) sort(ALL(x))
-#define REVERSE(x) reverse(ALL(x))
+#define SORT_DESC(x) sort(ALL(x), greater<int>()); // Descending order
+#define REVERSE(x) reverse((x).begin(), (x).end())
 #define vec_EMPLACE(vec, index, value) (vec).emplace((vec).begin() + (index), (value))
 #define vec_ERASE(vec, index) vec.erase(vec.begin() + (index))
 #define vec_sz(x) ((int)(x).size())
+
+// Search
+#define BINARY_SEARCH(vec, x) binary_search( ALL(vec) , (x)) // Binary search for x in vec -> it returns true if x is found, false otherwise
+#define LOWER_BOUND(vec, x) lower_bound( ALL(vec), (x)) // Returns an iterator to the first element that is not less than x
+#define BINARY_INDEX(v, x) (BINARY_SEARCH((v), (x)) ? (LOWER_BOUND((v), (x)) - (v).begin())  :  -1)
+
+
 //==================================================
 #define ff first
 #define ss second
