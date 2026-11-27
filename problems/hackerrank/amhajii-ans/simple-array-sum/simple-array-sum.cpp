@@ -62,17 +62,10 @@ using namespace std;
 
 
 void Main(){
-
-    // PRINT("Hello, World!");
-    // cout<<"ok"<<endl;
     READ(n);
-    // PRINT("vec");
     vecInt vec(n);
     READ_VEC(vec, n);
-
-    // DEBUG_VEC(vec);
     PRINT(SUM(vec));
-
 }
 int main(){
     // FAST_IO;
