@@ -1,15 +1,9 @@
 # templates
 
 <!-- DIRECTORY-CONTENTS:START -->
-## Directory Contents
+<!-- ## Directory Contents -->
 
 ### Subdirectories
 
-- [cpp](cpp/README.md)
-
-### Files
-
-- [algorithm-template.md](algorithm-template.md)
-- [contest-template.md](contest-template.md)
-- [problem-template.md](problem-template.md)
+- [Main-Template](Main_Template.cpp)
 <!-- DIRECTORY-CONTENTS:END -->
