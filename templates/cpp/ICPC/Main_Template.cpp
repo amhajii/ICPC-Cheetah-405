@@ -29,8 +29,8 @@ Details:
 #define vecInt vector<int>
 #define vecInt vector<int>
 #define ALL(x) x.begin(), x.end()
-#define vec_SORT(x) sort(ALL(x))
-#define vec_REVERSE(x) reverse(ALL(x))
+#define SORT(x) sort(ALL(x))
+#define REVERSE(x) reverse(ALL(x))
 #define vec_EMPLACE(vec, index, value) (vec).emplace((vec).begin() + (index), (value))
 #define vec_ERASE(vec, index) vec.erase(vec.begin() + (index))
 #define vec_sz(x) ((int)(x).size())
