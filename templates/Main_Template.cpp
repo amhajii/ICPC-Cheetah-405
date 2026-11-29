@@ -66,6 +66,7 @@ using Matrix = std::vector<std::vector<int>>;
 
 #define mk make_pair
 #define FOR(i, a, b) int i ; for ( i = (a); i < (b); i++)
+#define RANGE(r) int i ; for ( i = 0; i < (r); i++)
 
 // ====================================================
 const int INF = 1e9 + 7;
