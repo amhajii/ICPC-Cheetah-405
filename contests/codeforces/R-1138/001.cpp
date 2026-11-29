@@ -58,18 +58,14 @@ using Matrix = std::vector<std::vector<int>>;
 using namespace std;
 
 void Main(){
+
     READ(l);
+    
     READ(a);
     READ(b);
 
-    int d1 = gcd(l , a);
-    int d2 = gcd(l , b);
-
-    int common = lcm(d1 , d2);
-
-    int answer = l / common;
-
-    PRINT(answer);
+    int temp = lcm(a, b);
+    
 }
 
 int main()
