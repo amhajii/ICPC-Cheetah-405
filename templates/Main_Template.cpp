@@ -29,12 +29,12 @@ Details:
 //= Vector ==================================================
 #define vecInt vector<int>
 #define ALL(x) x.begin(), x.end()
-#define SORT(x) sort(ALL(x))
-#define SORT_DESC(x) sort(ALL(x), greater<int>()); // Descending order
-#define REVERSE(x) reverse((x).begin(), (x).end())
+#define SORT(vec) sort(ALL(vec))
+#define SORT_DESC(vec) sort(ALL(vec), greater<int>()); // Descending order
+#define REVERSE(vec) reverse((vec).begin(), (vec).end())
 #define vec_EMPLACE(vec, index, value) (vec).emplace((vec).begin() + (index), (value))
 #define vec_ERASE(vec, index) vec.erase(vec.begin() + (index))
-#define vec_sz(x) ((int)(x).size())
+#define vec_sz(vec) ((int)(vec).size())
 
 // Search
 #define BINARY_SEARCH(vec, x) binary_search( ALL(vec) , (x)) // Binary search for x in vec -> it returns true if x is found, false otherwise
@@ -58,15 +58,15 @@ Details:
 using vi = std::vector<int>;
 using Matrix = std::vector<std::vector<int>>;
 
-#define READ(n) int n; cin >> n
-#define READ_VEC(vec, n) for (int i = 0; i < n; i++) cin >> vec[i]
+#define READ(variable) int variable; cin >> variable
+#define READ_VEC(vec, len) for (int i = 0; i < len; i++) cin >> vec[i]
 #define PRINT_VEC(vec) for (auto x : vec) cout << x << ' '; cout << '\n'
 #define READ_PAIR(p) int p##_ff, p##_ss; cin >> p##_ff >> p##_ss; auto p = mp(p##_ff, p##_ss)
 // ====================================================
 
 #define mk make_pair
-#define FOR(i, a, b) int i ; for ( i = (a); i < (b); i++)
-#define RANGE(r) int i ; for ( i = 0; i < (r); i++)
+#define FOR(i, from, to) int i ; for ( i = (from); i < (to); i++)
+#define RANGE(repeat_N) int i ; for ( i = 0; i < (repeat_N); i++)
 
 // ====================================================
 const int INF = 1e9 + 7;
@@ -84,6 +84,7 @@ void Main(){
     READ_VEC(vec, n);
     PRINT(SUM(vec));
 
+    
     string res; //result
     bool condition = true;
     cout << (condition ? res : "-1") << endl;
