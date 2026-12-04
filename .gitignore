@@ -1,4 +1,5 @@
 /private-tests/*
+.obsidian
 .exe
 
 # C++ build artifacts
