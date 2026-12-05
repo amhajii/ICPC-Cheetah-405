@@ -12,6 +12,8 @@ Please, join by the link https://codeforces.com/contests/2292
 - [Problem E](./E/)
 - [Problem F](./F/)
 - [Problem G](./G/)
+- [Problem H](./H/)
+
 
 
 
