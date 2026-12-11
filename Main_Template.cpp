@@ -95,6 +95,9 @@ void Main(){
 }
 int main(){
     // FAST_IO;
-    Main();
+    
+    READ(t);
+    while (t--) Main();
+    
     return 0;
 }
