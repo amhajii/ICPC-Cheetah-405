@@ -24,6 +24,9 @@ Details:
 #define DEBUG_MAP(m) do { cerr << #m << " = {"; for (auto &[k,v] : m) cerr << "[" << k << ":" << v << "] "; cerr << "}\n"; } while(0)
 #define DEBUG_SET(s) do { cerr << #s << " = {"; for (auto &_x : s) cerr << _x << ' '; cerr << "}\n"; } while(0)
 
+#define SEPARATOR() cout << "--------------------------------------------------" << '\n'
+
+
 #define endl '\n'
 
 //= Vector ==================================================
