@@ -76,28 +76,52 @@ const int INF = 1e9 + 7;
 
 using namespace std;
 
-void reads(vecInt &Arr, int len){
+void Main(int n)
+{
+
+    vecInt v(n);
+    READ_VEC(v , n);
+
+    int answer = 0;
+    bool found = false;
+
+    for(int i = 0 ; i < n ; i++)
+    {
+        if(v[i] % 3 != 2)
+        {
+            if(!found || v[i] < answer)
+            {
+                answer = v[i];
+                found = true;
+            }
+        }
+    }
+
+    if(!found)
+    {
+        PRINT(-1);
+    }
+
+    else
+    {
+        PRINT(answer);
+    }
+    
 
 }
 
-void Main(){
+int main()
+{
 
-    READ(n);
-    vecInt vec(n);
-    READ_VEC(vec, n);
-    PRINT(SUM(vec));
-
-    
-    string res; //result
-    bool condition = true;
-    cout << (condition ? res : "-1") << endl;
-
-}
-int main(){
-    // FAST_IO;
-    
+    FAST_IO;
     READ(t);
-    while (t--) Main();
+
+    while(t--)
+    {
+        READ(n);
+        Main(n);
+    }
+
     
     return 0;
 }
